@@ -1,0 +1,13 @@
+**Tilgangur:** Tilgangur hulstrins er að vernda arduinoið frá heiminum. Arduinoið sjálft er nokkuð viðkvæmt og hefur enga verndun frá umhverfinu, þannig til þess að halda því á lífi aðeins lengur er gott að setja það í hulstur.
+
+**Helstu atriði og vandamál:** Það sem hulstrið þarf að geta gert er að lokast og halda arduinoinu nokkuð föstu. Það þarf ekki að halda arduinoinu 100% pikkfast en nóg svo það sé ekki að fara að fljúga um inni í því. Hér fyrir neðan er listi af hlutum sem þurfti að gera grein fyrir í hönnununi.
+
+* Það þarf smá auka pláss að neðan af því arduinoið er aðeins hærra en stendur í teikningum, vegna málmendana undir því.
+* Arduinoið þarf að haldast í hulstrinu.
+* Hulstrið þarf að vera með slider-lok af því það er cool.
+* Hulstrið og lokið þarf að vera með holur fyrir tengingar í arduinoið.
+* Lokið og hulstrið þarf göt til þess að slide-a pinnum til þess að festa lokið.
+* Extra göt til þess að festa skrúfu fyrir valmöguleikann að festa arduinoinn í hulstrinu permanently.
+
+**Verkferlið:** Allt var hannað í Tinkercad. Byrjaði á að búa til cross-section af hulstrinu og lengdi/stækkaði það til þess að fá hulstrið sjálft. Síðan gerði ég lokið, og gataði það og hulstrið svo hægt væri að festa þau saman eftir að lokinu væri slide-að inn.
+
