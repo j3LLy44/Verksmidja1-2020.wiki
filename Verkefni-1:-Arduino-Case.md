@@ -12,7 +12,7 @@
 
 [Link að Tinkercad Teikingunni](https://www.tinkercad.com/things/kIenKJkIny7-arduino-case)
 
-[Link að stl file fyrir niðurhalningu](https://github.com/j3LLy44/Verksmidja1-2020/blob/master/Arduino%20Case%20Files/Arduino%20Case.stl)
+[Link að stl file download](https://github.com/j3LLy44/Verksmidja1-2020/blob/master/Arduino%20Case%20Files/Arduino%20Case.stl)
 
 **Myndir:** 
 
