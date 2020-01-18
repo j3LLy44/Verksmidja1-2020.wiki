@@ -14,7 +14,7 @@
 
 [Link að stl file download](https://github.com/j3LLy44/Verksmidja1-2020/blob/master/Arduino%20Case%20Files/Arduino%20Case.stl)
 
-**Myndir:** 
+**Mælingar:** 
 
 ![](https://github.com/j3LLy44/Verksmidja1-2020/blob/master/Arduino%20Case%20Files/Pictures/Box2.png)
 ![](https://github.com/j3LLy44/Verksmidja1-2020/blob/master/Arduino%20Case%20Files/Pictures/SlideCover2.png)
