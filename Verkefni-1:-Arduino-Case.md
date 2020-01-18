@@ -8,7 +8,7 @@
 * Hulstrið og lokið þarf að vera með holur fyrir tengingar í arduinoið.
 * Lokið og hulstrið þarf göt til þess að slide-a pinnum til þess að festa lokið.
 
-**Verkferlið:** Allt var hannað í Tinkercad. Byrjaði á að búa til cross-section af hulstrinu og lengdi/stækkaði það til þess að fá hulstrið sjálft. Síðan gerði ég lokið, og gataði það og hulstrið svo hægt væri að festa þau saman me pinnum eftir að lokinu væri slide-að inn.
+**Verkferlið:** Allt var hannað í Tinkercad. Byrjaði á að búa til cross-section af hulstrinu og lengdi/stækkaði það til þess að fá hulstrið sjálft. Síðan gerði ég lokið, og gataði það og hulstrið svo hægt væri að festa þau saman me pinnum eftir að lokinu væri slide-að inn. Auk þess gerði ég líka göt í lokið og boxið til þess að koma tengingum í arduinoinn þegar hann er í því.
 
 [Link að Tinkercad Teikingunni](https://www.tinkercad.com/things/kIenKJkIny7-arduino-case)
 
