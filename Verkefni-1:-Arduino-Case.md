@@ -7,7 +7,6 @@
 * Hulstrið þarf að vera með slider-lok af því það er cool.
 * Hulstrið og lokið þarf að vera með holur fyrir tengingar í arduinoið.
 * Lokið og hulstrið þarf göt til þess að slide-a pinnum til þess að festa lokið.
-* Extra göt til þess að festa skrúfu fyrir valmöguleikann að festa arduinoinn í hulstrinu permanently.
 
 **Verkferlið:** Allt var hannað í Tinkercad. Byrjaði á að búa til cross-section af hulstrinu og lengdi/stækkaði það til þess að fá hulstrið sjálft. Síðan gerði ég lokið, og gataði það og hulstrið svo hægt væri að festa þau saman eftir að lokinu væri slide-að inn.
 
