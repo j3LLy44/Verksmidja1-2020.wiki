@@ -19,3 +19,8 @@ Til þess að festa arduinoinn var veggurinn með svona "ledge" sem voru sniðu�
 
 ![](https://github.com/j3LLy44/Verksmidja1-2020/blob/master/Arduino%20Case%20Files/Pictures/Box2.png)
 ![](https://github.com/j3LLy44/Verksmidja1-2020/blob/master/Arduino%20Case%20Files/Pictures/SlideCover2.png)
+
+**Niðurstaða:** Kassin kom nokkuð vel út í prentun þótt hún hafi verið dáldið gróf. Arduinoinn festist vel í honum og hreyfist varla neitt inn í honum. lokið þurfti að sanda niður dáldið svo það passi en það gæti verið af því prentunin var svo gróf. Pinnarnir virkuðu ekki og komu ekki með prentunninni. Sem skipti ekki máli af því holan sem ég gerði fyrir pinnana var ekki sýnileg vegna grófleikanum. Hægt er að tengja allt í arduinoinn þegar hann er inn í hulstrinu en það var tæpt með power portið, og mætti færa það aðeins til hliðar svo það sé aðgengilegra að tengja þar.
+
+![](https://github.com/j3LLy44/Verksmidja1-2020/blob/master/Arduino%20Case%20Files/Pictures/Ni%C3%B0ursta%C3%B0a1.jpg)
+![](https://github.com/j3LLy44/Verksmidja1-2020/blob/master/Arduino%20Case%20Files/Pictures/Ni%C3%B0ursta%C3%B0a2.jpg)
