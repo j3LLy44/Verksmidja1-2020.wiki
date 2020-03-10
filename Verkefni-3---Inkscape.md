@@ -1,6 +1,7 @@
 # **Makers+ Logo:**
 * Ég notaði Illustrator í logohönnunina.
 * Ásamt Logoinu gerði ég litaskemu og valdi font til þess að nota með logoinu.
+* Ég senti það inn í gegnum email til þess að taka þátt í Makers+ hönnunarkeppninni.
 
 [svg niðurhal (litað)](https://github.com/j3LLy44/Verksmidja1-2020/blob/master/Verkefni3/M%2B%20SVG.svg)
   
