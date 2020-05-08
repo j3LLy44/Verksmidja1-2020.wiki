@@ -32,6 +32,10 @@ i: Þetta gerði ég með því að eyða reikningunum sem breyta cmí inches og
 ii: Tími í míkrósekúndum sem það á að bíða eftir púlsinum.
 
 # 7.
+[Youtube Link](https://youtu.be/UNWLr6SbcsE)
+
+![](https://github.com/j3LLy44/Verksmidja1-2020/blob/master/Annotation%202020-05-08%20223725.png)
+
 i: duty cycle er brot af einu tímabili þar sem merki eða kerfi er virkt. Tíðnin er hverssu oft eitthvað gerist inn í kerfinu.
 
-ii:
+ii: Til þessa finna hertz á einhverju tekur'u hversu oft eitthvað gerðist á vissu tímabili (í sek) og deilir því með sekúndunum sem það tók.
